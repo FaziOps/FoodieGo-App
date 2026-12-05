@@ -43,7 +43,6 @@ flutterfire configure          # generates real firebase_options.dart
 flutter run
 ```
 
-
 You also need, in your Firebase project:
 - Authentication → Email/Password provider enabled
 - Firestore → collections `users`, `orders`, `menuItems`, `categories`
